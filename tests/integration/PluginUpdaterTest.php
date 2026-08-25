@@ -77,7 +77,7 @@ class Plugin_Updater_Test extends WP_UnitTestCase {
 		$this->assertSame( '0.2.0', $result->response[ $plugin ]->new_version );
 		$this->assertSame( '6.6', $result->response[ $plugin ]->requires );
 		$this->assertSame( '7.4', $result->response[ $plugin ]->requires_php );
-		$this->assertSame( '7.0', $result->response[ $plugin ]->tested );
+		$this->assertSame( '7.1', $result->response[ $plugin ]->tested );
 		$this->assertSame(
 			'https://example.com/od-related-query.zip',
 			$result->response[ $plugin ]->package
@@ -123,7 +123,7 @@ class Plugin_Updater_Test extends WP_UnitTestCase {
 		$this->assertStringContainsString( '0.2.0', $information->version );
 		$this->assertSame( '6.6', $information->requires );
 		$this->assertSame( '7.4', $information->requires_php );
-		$this->assertSame( '7.0', $information->tested );
+		$this->assertSame( '7.1', $information->tested );
 	}
 
 	/**
@@ -208,7 +208,7 @@ class Plugin_Updater_Test extends WP_UnitTestCase {
  * Version: 0.2.0
  * Requires at least: 6.6
  * Requires PHP: 7.4
- * Tested up to: 7.0
+ * Tested up to: 7.1
  */
 PHP;
 

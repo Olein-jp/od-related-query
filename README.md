@@ -29,7 +29,7 @@ REST preview; on the frontend, the currently displayed post is always used.
 
 ## Requirements
 
-- WordPress 6.6 or later (tested up to WordPress 7.0)
+- WordPress 6.6 or later (tested up to WordPress 7.1)
 - PHP 7.4 or later
 - The WordPress block editor and the Core Query Loop block
 - A block theme when placing Related Content in a Site Editor template

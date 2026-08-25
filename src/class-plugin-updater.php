@@ -41,7 +41,7 @@ final class Plugin_Updater {
 				'homepage'     => 'https://github.com/Olein-jp/od-related-query',
 				'requires'     => '6.6',
 				'requires_php' => '7.4',
-				'tested'       => '7.0',
+				'tested'       => '7.1',
 			)
 		);
 	}
