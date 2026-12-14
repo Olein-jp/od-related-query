@@ -2,10 +2,10 @@
 /**
  * Plugin Name:       OD Related Query
  * Description:       Adds a related-content variation to the Query Loop block.
- * Version:           0.1.2
+ * Version:           0.1.3
  * Requires at least: 6.6
  * Requires PHP:      7.4
- * Tested up to:      7.1
+ * Tested up to:      7.2
  * Author:            Koji Kuno
  * Author URI:        https://olein-design.com
  * License:           GPL-2.0-or-later
@@ -22,7 +22,7 @@ namespace OD_Related_Query;
 defined( 'ABSPATH' ) || exit;
 
 define( 'OD_RELATED_QUERY_FILE', __FILE__ );
-define( 'OD_RELATED_QUERY_VERSION', '0.1.2' );
+define( 'OD_RELATED_QUERY_VERSION', '0.1.3' );
 
 $od_related_query_autoloader = __DIR__ . '/vendor/autoload.php';
 
